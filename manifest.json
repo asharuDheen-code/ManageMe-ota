@@ -1,10 +1,10 @@
 {
-  "version": "1.0.34-ota1",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.34-ota1/bundle-1.0.34-ota1.zip",
-  "checksum": "82953d0ffc4853de915e4f54ae10b5c0870b35adb3f325ef04302ba878e093c5",
+  "version": "1.0.34-ota2",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.34-ota2/bundle-1.0.34-ota2.zip",
+  "checksum": "840def2d3a21ffb932714d502af78b048dda2ab1d327cbb7d9de3ac234ee1d1f",
   "minVersionCode": 40,
   "maxVersionCode": 40,
-  "notes": "Record Payment: balance due, due-only customers, advance; Malayalam in report PDFs",
-  "commit": "7901dae",
-  "publishedAt": "2026-12-06T07:47:44.399Z"
+  "notes": "Temple: booking dialog redesign + Record Payment + Malayalam report PDFs",
+  "commit": "42bdd75",
+  "publishedAt": "2026-12-06T08:03:48.687Z"
 }
