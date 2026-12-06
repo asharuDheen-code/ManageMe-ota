@@ -1,9 +1,10 @@
 {
-  "version": "builtin",
-  "url": "",
-  "checksum": "",
+  "version": "1.0.34-ota1",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.34-ota1/bundle-1.0.34-ota1.zip",
+  "checksum": "82953d0ffc4853de915e4f54ae10b5c0870b35adb3f325ef04302ba878e093c5",
   "minVersionCode": 40,
   "maxVersionCode": 40,
-  "notes": "Stopped: phones go back to the code built into their app.",
-  "publishedAt": "2026-12-06T07:36:33.916Z"
+  "notes": "Record Payment: balance due, due-only customers, advance; Malayalam in report PDFs",
+  "commit": "7901dae",
+  "publishedAt": "2026-12-06T07:47:44.399Z"
 }
