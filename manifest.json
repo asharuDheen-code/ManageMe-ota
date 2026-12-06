@@ -1,10 +1,10 @@
 {
-  "version": "1.0.33-ota1",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.33-ota1/bundle-1.0.33-ota1.zip",
-  "checksum": "a85ab325057410e4b5a46da1c903c933d0b1f82c442a9b731db1572f7c0e64ef",
-  "minVersionCode": 39,
-  "maxVersionCode": 39,
-  "notes": "Public links (QR menu, loyalty card, attendance) use managemesuite.com; app links accept the new domain",
-  "commit": "d994711",
-  "publishedAt": "2026-11-26T12:47:55.132Z"
+  "version": "1.0.34-ota1",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.34-ota1/bundle-1.0.34-ota1.zip",
+  "checksum": "12c0f60c831ce2c7fb5cffe678c8ab854c54921054e9d62decadce59908f97cd",
+  "minVersionCode": 40,
+  "maxVersionCode": 40,
+  "notes": "Web bundle from 7901dae.",
+  "commit": "7901dae",
+  "publishedAt": "2026-12-06T07:36:15.078Z"
 }
