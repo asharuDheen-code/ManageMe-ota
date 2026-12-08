@@ -1,10 +1,10 @@
 {
-  "version": "1.0.33-ota2",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.33-ota2/bundle-1.0.33-ota2.zip",
-  "checksum": "ed539dbeb577f9982b0976a9d854e127dccc44b1ea96f4ed7efde047fe4bb61d",
-  "minVersionCode": 39,
-  "maxVersionCode": 39,
-  "notes": "Temple: booking dialog redesign + Record Payment + Malayalam report PDFs (on 1.0.33-ota1 code)",
-  "commit": "9fea075",
-  "publishedAt": "2026-12-06T08:20:22.079Z"
+  "version": "1.0.36-ota1",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.36-ota1/bundle-1.0.36-ota1.zip",
+  "checksum": "507174afb65d82405cafa90067d1914f0f2a4621a2d92769e61b0318bdbc45e2",
+  "minVersionCode": 42,
+  "maxVersionCode": 42,
+  "notes": "Malayalam on thermal receipts + after-call popup refreshes the open lead (1.0.36 code)",
+  "commit": "6ed3ca8",
+  "publishedAt": "2026-12-08T13:35:23.721Z"
 }
