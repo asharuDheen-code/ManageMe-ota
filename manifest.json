@@ -1,10 +1,10 @@
 {
-  "version": "1.0.36-ota2",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.36-ota2/bundle-1.0.36-ota2.zip",
-  "checksum": "f9c70a4b4d74ce2da584dca1998d56a93461f5e44e96409196c06b63c3fa6989",
+  "version": "1.0.36-ota3",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.36-ota3/bundle-1.0.36-ota3.zip",
+  "checksum": "b095315343070dec1b8164c897923e26dd54f6b38d8ad89fe49d33232593073c",
   "minVersionCode": 42,
   "maxVersionCode": 42,
-  "notes": "POS opens full screen on tablets (blinking Exit + Back), POS search by product code, Demos & calls Free by default (1.0.36 code)",
-  "commit": "8ccc3c1",
-  "publishedAt": "2026-12-09T14:58:48.947Z"
+  "notes": "Instruction panels open above full-screen POS (1.0.36 code)",
+  "commit": "6a89b29",
+  "publishedAt": "2026-12-09T15:31:38.381Z"
 }
