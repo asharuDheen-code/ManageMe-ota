@@ -1,10 +1,10 @@
 {
-  "version": "1.0.36-ota3",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.36-ota3/bundle-1.0.36-ota3.zip",
-  "checksum": "b095315343070dec1b8164c897923e26dd54f6b38d8ad89fe49d33232593073c",
-  "minVersionCode": 42,
-  "maxVersionCode": 42,
-  "notes": "Instruction panels open above full-screen POS (1.0.36 code)",
-  "commit": "6a89b29",
-  "publishedAt": "2026-12-09T15:31:38.381Z"
+  "version": "1.0.37-ota1",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.37-ota1/bundle-1.0.37-ota1.zip",
+  "checksum": "7486a9d51ccf1f08a958e83bf0584a96cef2a91ac9d4dd4262b74a5215bf4513",
+  "minVersionCode": 43,
+  "maxVersionCode": 43,
+  "notes": "Jewellery Advanced status, Product Sales profit + stock left, Temple counter words",
+  "commit": "6209bf8",
+  "publishedAt": "2026-12-11T11:47:26.299Z"
 }
