@@ -1,10 +1,10 @@
 {
-  "version": "1.0.37-ota1",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.37-ota1/bundle-1.0.37-ota1.zip",
-  "checksum": "7486a9d51ccf1f08a958e83bf0584a96cef2a91ac9d4dd4262b74a5215bf4513",
+  "version": "1.0.37-ota2",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.37-ota2/bundle-1.0.37-ota2.zip",
+  "checksum": "5fc825b9c412f0b6fe042ea2c405af61fc73bcad79601e03d8a1eb5b3777a965",
   "minVersionCode": 43,
   "maxVersionCode": 43,
-  "notes": "Jewellery Advanced status, Product Sales profit + stock left, Temple counter words",
-  "commit": "6209bf8",
-  "publishedAt": "2026-12-11T11:47:26.299Z"
+  "notes": "Google sign-in in the app; POS asks Cash/UPI/Card on print; bill design editor",
+  "commit": "facfa5c",
+  "publishedAt": "2026-12-12T10:39:33.277Z"
 }
