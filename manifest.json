@@ -1,10 +1,10 @@
 {
-  "version": "1.0.37-ota2",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.37-ota2/bundle-1.0.37-ota2.zip",
-  "checksum": "5fc825b9c412f0b6fe042ea2c405af61fc73bcad79601e03d8a1eb5b3777a965",
+  "version": "1.0.37-ota3",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.37-ota3/bundle-1.0.37-ota3.zip",
+  "checksum": "9909775721523d6e9158da74c58401a17074a56bc2c93cdbdda9e30c59c46ffe",
   "minVersionCode": 43,
   "maxVersionCode": 43,
-  "notes": "Google sign-in in the app; POS asks Cash/UPI/Card on print; bill design editor",
-  "commit": "facfa5c",
-  "publishedAt": "2026-12-12T10:39:33.277Z"
+  "notes": "Lead call rules, sign-up WhatsApp check, UPI default, Income, invoice old balance, Record Payment, Collections future date",
+  "commit": "c80f53c",
+  "publishedAt": "2026-12-15T04:44:05.942Z"
 }
