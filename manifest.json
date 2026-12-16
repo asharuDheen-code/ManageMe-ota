@@ -1,10 +1,10 @@
 {
-  "version": "1.0.37-ota4",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.37-ota4/bundle-1.0.37-ota4.zip",
-  "checksum": "fd958014bb25282f8ec5ef7b47c989883ad8697cba07ba991673685cd742399a",
+  "version": "1.0.37-ota5",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.37-ota5/bundle-1.0.37-ota5.zip",
+  "checksum": "268af141813ae06b227360c74db04064663de0a7e8db3c0276b8f86a6a51e31a",
   "minVersionCode": 43,
   "maxVersionCode": 43,
-  "notes": "POS Arrange, last product row on tablets, QR menu orders, staff Settings",
-  "commit": "0f2720c",
-  "publishedAt": "2026-12-15T08:36:57.773Z"
+  "notes": "Collections: Add Due can take a date ahead",
+  "commit": "4451be1",
+  "publishedAt": "2026-12-16T05:34:27.276Z"
 }
