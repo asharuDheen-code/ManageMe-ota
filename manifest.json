@@ -1,10 +1,10 @@
 {
-  "version": "1.0.37-ota5",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.37-ota5/bundle-1.0.37-ota5.zip",
-  "checksum": "268af141813ae06b227360c74db04064663de0a7e8db3c0276b8f86a6a51e31a",
+  "version": "1.0.37-ota6",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.37-ota6/bundle-1.0.37-ota6.zip",
+  "checksum": "9a40db50dc751163334179a4b6bd259e377777d6735ee24328cd29a74e62e808",
   "minVersionCode": 43,
   "maxVersionCode": 43,
-  "notes": "Collections: Add Due can take a date ahead",
-  "commit": "4451be1",
-  "publishedAt": "2026-12-16T05:34:27.276Z"
+  "notes": "Product form shows what is missing under each field; Customer Summary report",
+  "commit": "b05bb36",
+  "publishedAt": "2026-12-16T08:13:08.607Z"
 }
