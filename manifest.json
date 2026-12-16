@@ -1,10 +1,10 @@
 {
-  "version": "1.0.37-ota7",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.37-ota7/bundle-1.0.37-ota7.zip",
-  "checksum": "ffb5a90cec02516b13892620adbe8ab638bf71e1a18583c206104134878c8109",
+  "version": "1.0.37-ota8",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.37-ota8/bundle-1.0.37-ota8.zip",
+  "checksum": "8a6debe2aa08509a731c2639f4b02ea333ff739af18bdc13d45714168acd33f9",
   "minVersionCode": 43,
   "maxVersionCode": 43,
-  "notes": "Van Sales and Order Booking: Add button no longer covers the tabs on tablets",
-  "commit": "7f33a3a",
-  "publishedAt": "2026-12-16T08:37:54.857Z"
+  "notes": "Update notice fits every screen size",
+  "commit": "d84f83f",
+  "publishedAt": "2026-12-16T09:03:31.374Z"
 }
