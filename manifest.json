@@ -1,10 +1,10 @@
 {
-  "version": "1.0.37-ota9",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.37-ota9/bundle-1.0.37-ota9.zip",
-  "checksum": "1c9bf4d9b19f68929e034a4a395b40620c5d18002c43a445dbecd636c1006cac",
+  "version": "1.0.37-ota10",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.37-ota10/bundle-1.0.37-ota10.zip",
+  "checksum": "710e82dea0cc0f292f4b1583d3ae0d048a201d492960778b7ae7d760b363eeb4",
   "minVersionCode": 43,
   "maxVersionCode": 43,
-  "notes": "Cancel a paid invoice: refunded is the default choice",
-  "commit": "b0e6de0",
-  "publishedAt": "2026-12-16T10:36:12.279Z"
+  "notes": "POS redesign for phone and tablet, quicker tables, payment fix, no blank paper after bills",
+  "commit": "65109df",
+  "publishedAt": "2026-12-18T05:58:00.319Z"
 }
