@@ -1,10 +1,10 @@
 {
-  "version": "1.0.37-ota10",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.37-ota10/bundle-1.0.37-ota10.zip",
-  "checksum": "710e82dea0cc0f292f4b1583d3ae0d048a201d492960778b7ae7d760b363eeb4",
+  "version": "1.0.37-ota11",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.37-ota11/bundle-1.0.37-ota11.zip",
+  "checksum": "ee9d3f6a0034ebca0272d5b35a280d56e2a728305301e0999a3d5b43e829bff4",
   "minVersionCode": 43,
   "maxVersionCode": 43,
-  "notes": "POS redesign for phone and tablet, quicker tables, payment fix, no blank paper after bills",
-  "commit": "65109df",
-  "publishedAt": "2026-12-18T05:58:00.319Z"
+  "notes": "Stock types, Add stock, Stock Corrections, lighter open-bill checks",
+  "commit": "513f935",
+  "publishedAt": "2026-12-19T14:34:24.109Z"
 }
