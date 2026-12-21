@@ -1,10 +1,10 @@
 {
-  "version": "1.0.38-ota1",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.38-ota1/bundle-1.0.38-ota1.zip",
-  "checksum": "62ed0e796a04f05ae8a2f606cf273478f397f25532295348b2e6a00767fcc55e",
+  "version": "1.0.38-ota2",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.38-ota2/bundle-1.0.38-ota2.zip",
+  "checksum": "51385c4757ea5bbbface4e8cd372f737dc7ed3ea6d7a2e18c93868732e855e97",
   "minVersionCode": 43,
   "maxVersionCode": 44,
-  "notes": "POS product list fills large screens",
-  "commit": "34f42a7",
-  "publishedAt": "2026-12-21T10:04:40.921Z"
+  "notes": "Stock out from the till, KOT+Bill button on phones",
+  "commit": "850fa87",
+  "publishedAt": "2026-12-21T15:50:19.163Z"
 }
