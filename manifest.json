@@ -1,10 +1,10 @@
 {
-  "version": "1.0.37-ota13",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.37-ota13/bundle-1.0.37-ota13.zip",
-  "checksum": "7f9774926830a70eb0756a33692819f9acc11fe4068e6b78e2e65535afeef660",
+  "version": "1.0.38-ota1",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.38-ota1/bundle-1.0.38-ota1.zip",
+  "checksum": "62ed0e796a04f05ae8a2f606cf273478f397f25532295348b2e6a00767fcc55e",
   "minVersionCode": 43,
-  "maxVersionCode": 43,
-  "notes": "Clear festival logos in the app, plus the latest web improvements",
-  "commit": "18d7432",
-  "publishedAt": "2026-12-21T07:37:24.022Z"
+  "maxVersionCode": 44,
+  "notes": "POS product list fills large screens",
+  "commit": "34f42a7",
+  "publishedAt": "2026-12-21T10:04:40.921Z"
 }
