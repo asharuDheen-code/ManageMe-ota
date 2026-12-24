@@ -1,10 +1,10 @@
 {
-  "version": "1.0.38-ota3",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.38-ota3/bundle-1.0.38-ota3.zip",
-  "checksum": "6bcd9fb4eacbe1ab59fedad7030aa664bc3f43f98ff3bfff8e7764226d073106",
+  "version": "1.0.38-ota4",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.38-ota4/bundle-1.0.38-ota4.zip",
+  "checksum": "19cf5d7380b631be1cce06e72bb6cd3637531cc89ba8e151a39920e85cb7c24e",
   "minVersionCode": 43,
   "maxVersionCode": 44,
-  "notes": "Customer name and phone on the KOT (Settings switch)",
-  "commit": "372f7e7",
-  "publishedAt": "2026-12-22T05:28:46.456Z"
+  "notes": "Loyalty on Premium, one phone-number rule for customers, reminder and cancel-bill fixes",
+  "commit": "ed525b9",
+  "publishedAt": "2026-12-24T05:09:11.860Z"
 }
