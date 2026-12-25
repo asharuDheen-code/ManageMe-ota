@@ -1,10 +1,10 @@
 {
-  "version": "1.0.38-ota4",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.38-ota4/bundle-1.0.38-ota4.zip",
-  "checksum": "19cf5d7380b631be1cce06e72bb6cd3637531cc89ba8e151a39920e85cb7c24e",
+  "version": "1.0.38-ota5",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.38-ota5/bundle-1.0.38-ota5.zip",
+  "checksum": "b104c5f295ffeea73ee9774e61d996c68b36dab5300e632e7b7a45aa757d3e71",
   "minVersionCode": 43,
   "maxVersionCode": 44,
-  "notes": "Loyalty on Premium, one phone-number rule for customers, reminder and cancel-bill fixes",
-  "commit": "ed525b9",
-  "publishedAt": "2026-12-24T05:09:11.860Z"
+  "notes": "Salon customers can book services from the QR page on WhatsApp",
+  "commit": "1c52f3f",
+  "publishedAt": "2026-12-25T10:54:16.392Z"
 }
