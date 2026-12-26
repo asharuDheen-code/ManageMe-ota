@@ -1,10 +1,10 @@
 {
-  "version": "1.0.38-ota6",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.38-ota6/bundle-1.0.38-ota6.zip",
-  "checksum": "c5512faee58ecb75da915bf6617abcc767edc8b46513ce093191e2e843dbb3cc",
+  "version": "1.0.38-ota7",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.38-ota7/bundle-1.0.38-ota7.zip",
+  "checksum": "e6658c866421052a80f99e2781510cc27c542e1a880f827692a449ef3439714b",
   "minVersionCode": 43,
   "maxVersionCode": 44,
-  "notes": "Salon customers can book a day and time from the QR page; invoice date and payment corrections",
-  "commit": "ada61dc",
-  "publishedAt": "2026-12-26T05:10:37.651Z"
+  "notes": "Outstanding Balance fits a phone screen: cards in one row, one line per customer",
+  "commit": "3595bc3",
+  "publishedAt": "2026-12-26T08:26:37.502Z"
 }
