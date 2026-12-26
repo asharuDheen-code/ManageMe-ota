@@ -1,10 +1,10 @@
 {
-  "version": "1.0.38-ota5",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.38-ota5/bundle-1.0.38-ota5.zip",
-  "checksum": "b104c5f295ffeea73ee9774e61d996c68b36dab5300e632e7b7a45aa757d3e71",
+  "version": "1.0.38-ota6",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.38-ota6/bundle-1.0.38-ota6.zip",
+  "checksum": "c5512faee58ecb75da915bf6617abcc767edc8b46513ce093191e2e843dbb3cc",
   "minVersionCode": 43,
   "maxVersionCode": 44,
-  "notes": "Salon customers can book services from the QR page on WhatsApp",
-  "commit": "1c52f3f",
-  "publishedAt": "2026-12-25T10:54:16.392Z"
+  "notes": "Salon customers can book a day and time from the QR page; invoice date and payment corrections",
+  "commit": "ada61dc",
+  "publishedAt": "2026-12-26T05:10:37.651Z"
 }
