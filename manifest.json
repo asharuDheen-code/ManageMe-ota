@@ -1,10 +1,10 @@
 {
-  "version": "1.0.39-ota2",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.39-ota2/bundle-1.0.39-ota2.zip",
-  "checksum": "8f4530b9362155d5101460782e2c29df2c8d49d07bd3428b1553600af14d78b6",
+  "version": "1.0.39-ota3",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.39-ota3/bundle-1.0.39-ota3.zip",
+  "checksum": "8f2f3d335a9dde3d4624dddc88d5ac8bf537de816c5d4fc9e23e03518abde466",
   "minVersionCode": 43,
   "maxVersionCode": 45,
-  "notes": "Floor Plan menu follows the shop's own switch.",
-  "commit": "edb8c0e",
-  "publishedAt": "2026-12-26T13:01:41.000Z"
+  "notes": "Packet sales and stock, expiry and warranty, kitchen Wi-Fi printers.",
+  "commit": "f05a194",
+  "publishedAt": "2026-12-27T14:14:53.024Z"
 }
