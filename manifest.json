@@ -1,10 +1,10 @@
 {
-  "version": "1.0.39-ota4",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.39-ota4/bundle-1.0.39-ota4.zip",
-  "checksum": "2c627043a272a456f75cbd566b733bfc09114a277a0924340152ab73dd1f0519",
+  "version": "1.0.39-ota5",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.39-ota5/bundle-1.0.39-ota5.zip",
+  "checksum": "8c13dc9d6d61a963595bbf77fe4a96dc6ea878048b99dff32c3f6dcdc34af7da",
   "minVersionCode": 43,
   "maxVersionCode": 45,
-  "notes": "New notification sounds.",
-  "commit": "05f834c",
-  "publishedAt": "2026-12-27T15:51:15.364Z"
+  "notes": "Payment and invoice fixes, UPI QR, Customer Summary, number wheel fix",
+  "commit": "766c9b1",
+  "publishedAt": "2026-12-28T16:38:56.678Z"
 }
