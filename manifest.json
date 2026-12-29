@@ -1,10 +1,10 @@
 {
-  "version": "1.0.39-ota5",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.39-ota5/bundle-1.0.39-ota5.zip",
-  "checksum": "8c13dc9d6d61a963595bbf77fe4a96dc6ea878048b99dff32c3f6dcdc34af7da",
+  "version": "1.0.39-ota6",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.39-ota6/bundle-1.0.39-ota6.zip",
+  "checksum": "f5602393a8aba85e16dcf2efab0a3c365f0664695efe090ab631695b22135b78",
   "minVersionCode": 43,
   "maxVersionCode": 45,
-  "notes": "Payment and invoice fixes, UPI QR, Customer Summary, number wheel fix",
-  "commit": "766c9b1",
-  "publishedAt": "2026-12-28T16:38:56.678Z"
+  "notes": "Printer limit per shop, removed Wi-Fi printers cleared, lists open at 10 rows",
+  "commit": "83b8f9a",
+  "publishedAt": "2026-12-29T08:16:52.593Z"
 }
