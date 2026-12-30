@@ -1,10 +1,10 @@
 {
-  "version": "1.0.39-ota6",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.39-ota6/bundle-1.0.39-ota6.zip",
-  "checksum": "f5602393a8aba85e16dcf2efab0a3c365f0664695efe090ab631695b22135b78",
+  "version": "1.0.39-ota7",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.39-ota7/bundle-1.0.39-ota7.zip",
+  "checksum": "f5483ce6dc1b3f3882495c8cd8b5b2e9f194c5895708afbc29aade017312a6ac",
   "minVersionCode": 43,
   "maxVersionCode": 45,
-  "notes": "Printer limit per shop, removed Wi-Fi printers cleared, lists open at 10 rows",
-  "commit": "83b8f9a",
-  "publishedAt": "2026-12-29T08:16:52.593Z"
+  "notes": "Typed quantity fix in the till, slimmer quantity box, smoother removal",
+  "commit": "e930b1b",
+  "publishedAt": "2026-12-30T04:17:03.000Z"
 }
