@@ -1,10 +1,10 @@
 {
-  "version": "1.0.39-ota7",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.39-ota7/bundle-1.0.39-ota7.zip",
-  "checksum": "f5483ce6dc1b3f3882495c8cd8b5b2e9f194c5895708afbc29aade017312a6ac",
+  "version": "1.0.39-ota8",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.39-ota8/bundle-1.0.39-ota8.zip",
+  "checksum": "86d107647f475281504742ab4c0edf611745d4b1416d18352e6608c7d46893be",
   "minVersionCode": 43,
   "maxVersionCode": 45,
-  "notes": "Typed quantity fix in the till, slimmer quantity box, smoother removal",
-  "commit": "e930b1b",
-  "publishedAt": "2026-12-30T04:17:03.000Z"
+  "notes": "New sales invoice form, customer by name, held payments",
+  "commit": "3af76da",
+  "publishedAt": "2026-12-30T04:56:51.000Z"
 }
