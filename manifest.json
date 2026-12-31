@@ -1,10 +1,10 @@
 {
-  "version": "1.0.39-ota8",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.39-ota8/bundle-1.0.39-ota8.zip",
-  "checksum": "86d107647f475281504742ab4c0edf611745d4b1416d18352e6608c7d46893be",
+  "version": "1.0.39-ota9",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.39-ota9/bundle-1.0.39-ota9.zip",
+  "checksum": "730add1360a14c894fc479565140fd1b50f29331e696a1df3608e354c9b3bffd",
   "minVersionCode": 43,
   "maxVersionCode": 45,
-  "notes": "New sales invoice form, customer by name, held payments",
-  "commit": "3af76da",
-  "publishedAt": "2026-12-30T04:56:51.000Z"
+  "notes": "New kitchen ticket, quotation in your invoice design, logo crop, customer name fixes",
+  "commit": "fe5c9d8",
+  "publishedAt": "2026-12-31T03:48:10.833Z"
 }
