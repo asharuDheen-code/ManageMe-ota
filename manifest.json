@@ -1,10 +1,10 @@
 {
-  "version": "1.0.39-ota9",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.39-ota9/bundle-1.0.39-ota9.zip",
-  "checksum": "730add1360a14c894fc479565140fd1b50f29331e696a1df3608e354c9b3bffd",
+  "version": "1.0.39-ota10",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.39-ota10/bundle-1.0.39-ota10.zip",
+  "checksum": "b8140b7b9a97870e854085b94a3c6b9bd00bf3c78ea8e11af0867e1577b5e6da",
   "minVersionCode": 43,
   "maxVersionCode": 45,
-  "notes": "New kitchen ticket, quotation in your invoice design, logo crop, customer name fixes",
-  "commit": "fe5c9d8",
-  "publishedAt": "2026-12-31T03:48:10.833Z"
+  "notes": "UPI QR on the screen, Cash Paid filled in, walk-in name box, clearer bill",
+  "commit": "71ec3fe",
+  "publishedAt": "2026-12-31T06:56:25.000Z"
 }
