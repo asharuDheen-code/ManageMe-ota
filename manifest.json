@@ -1,10 +1,10 @@
 {
-  "version": "1.0.39-ota10",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.39-ota10/bundle-1.0.39-ota10.zip",
-  "checksum": "b8140b7b9a97870e854085b94a3c6b9bd00bf3c78ea8e11af0867e1577b5e6da",
+  "version": "1.0.39-ota11",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.39-ota11/bundle-1.0.39-ota11.zip",
+  "checksum": "5946f9784b6ce40d5109959bd98038a1f80115fa30da45d4df381ce70e9d155e",
   "minVersionCode": 43,
   "maxVersionCode": 45,
-  "notes": "UPI QR on the screen, Cash Paid filled in, walk-in name box, clearer bill",
-  "commit": "71ec3fe",
-  "publishedAt": "2026-12-31T06:56:25.000Z"
+  "notes": "Cancel a bill or one item from POS, AM/PM times, USB printer stays connected, New Year greeting",
+  "commit": "a5e873a",
+  "publishedAt": "2027-01-01T06:49:19.000Z"
 }
