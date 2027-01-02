@@ -1,10 +1,10 @@
 {
-  "version": "1.0.39-ota14",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.39-ota14/bundle-1.0.39-ota14.zip",
-  "checksum": "9569df6a6978b3512aa899b01f3d4d79387ed0463a13875a90b2902fc77bbc05",
+  "version": "1.0.39-ota15",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.39-ota15/bundle-1.0.39-ota15.zip",
+  "checksum": "5b7c5f9498c36ffee767383cbdc406f18929af8f6f8180d92bf4b3d57db31bae",
   "minVersionCode": 43,
   "maxVersionCode": 45,
-  "notes": "UPI QR asks for the Balance Due on the bill, and nothing on a bill already paid",
-  "commit": "dde2004",
-  "publishedAt": "2027-01-02T06:38:03.875Z"
+  "notes": "Buy 1 Get 1 offers and lead business type, both off by default",
+  "commit": "7b7e1f1",
+  "publishedAt": "2027-01-02T12:05:14.237Z"
 }
