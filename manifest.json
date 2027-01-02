@@ -1,10 +1,10 @@
 {
-  "version": "1.0.39-ota11",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.39-ota11/bundle-1.0.39-ota11.zip",
-  "checksum": "5946f9784b6ce40d5109959bd98038a1f80115fa30da45d4df381ce70e9d155e",
+  "version": "1.0.39-ota12",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.39-ota12/bundle-1.0.39-ota12.zip",
+  "checksum": "2ba9e8e7a781f284ff75dddf463062174d25cece2a17ae49412460d4ad22c7be",
   "minVersionCode": 43,
   "maxVersionCode": 45,
-  "notes": "Cancel a bill or one item from POS, AM/PM times, USB printer stays connected, New Year greeting",
-  "commit": "a5e873a",
-  "publishedAt": "2027-01-01T06:49:19.000Z"
+  "notes": "5 day grace after a plan ends, new plan-ended page, billing and bookings open in those days, booking staff list, billing country message, lead won sound",
+  "commit": "6561e29",
+  "publishedAt": "2027-01-02T05:53:25.968Z"
 }
