@@ -1,10 +1,10 @@
 {
-  "version": "1.0.39-ota13",
-  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.39-ota13/bundle-1.0.39-ota13.zip",
-  "checksum": "940d16559d5ff8be77dd2992fce19d2759381c5bb95ed815f1efa7591aefd244",
+  "version": "1.0.39-ota14",
+  "url": "https://github.com/asharuDheen-code/ManageMe-ota/releases/download/v1.0.39-ota14/bundle-1.0.39-ota14.zip",
+  "checksum": "9569df6a6978b3512aa899b01f3d4d79387ed0463a13875a90b2902fc77bbc05",
   "minVersionCode": 43,
   "maxVersionCode": 45,
-  "notes": "Lead won sound: in every shop, off until someone turns it on in Settings",
-  "commit": "711f30f",
-  "publishedAt": "2027-01-02T06:10:57.000Z"
+  "notes": "UPI QR asks for the Balance Due on the bill, and nothing on a bill already paid",
+  "commit": "dde2004",
+  "publishedAt": "2027-01-02T06:38:03.875Z"
 }
